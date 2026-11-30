@@ -25,13 +25,13 @@
   "forum_stats": {
     "posts": 7,
     "registered": "2026-05-23",
-    "last_visit": "2026-11-24"
+    "last_visit": "Вчера"
   },
-  "last_updated": "2026-11-29 11:22:05",
+  "last_updated": "2026-11-30 12:48:33",
   "last_calculation": {
     "credits_change": 5,
     "infection_change": 0.2,
     "whisper_change": 0,
-    "calculation_time": "2026-11-29T11:22:05.187954"
+    "calculation_time": "2026-11-30T12:48:33.554471"
   }
 }
