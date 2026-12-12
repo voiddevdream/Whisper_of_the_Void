@@ -28,12 +28,12 @@
       "registered": "2025-10-21",
       "last_visit": "2026-12-01"
     },
-    "last_updated": "2026-12-11 18:55:57",
+    "last_updated": "2026-12-12 17:37:36",
     "last_calculation": {
       "credits_change": 5,
       "infection_change": 0.2,
       "whisper_change": 0,
-      "calculation_time": "2026-12-11T18:55:57.571733"
+      "calculation_time": "2026-12-12T17:37:36.907685"
     }
   },
   "6": {
@@ -65,12 +65,12 @@
       "registered": "2026-05-23",
       "last_visit": "2026-11-29"
     },
-    "last_updated": "2026-12-11 18:55:57",
+    "last_updated": "2026-12-12 17:37:36",
     "last_calculation": {
       "credits_change": 5,
       "infection_change": 0.2,
       "whisper_change": 0,
-      "calculation_time": "2026-12-11T18:55:57.571743"
+      "calculation_time": "2026-12-12T17:37:36.907695"
     }
   },
   "5": {
@@ -102,12 +102,12 @@
       "registered": "2026-05-23",
       "last_visit": "2026-11-05"
     },
-    "last_updated": "2026-12-11 18:55:57",
+    "last_updated": "2026-12-12 17:37:36",
     "last_calculation": {
       "credits_change": 5,
       "infection_change": 0.2,
       "whisper_change": 0,
-      "calculation_time": "2026-12-11T18:55:57.571747"
+      "calculation_time": "2026-12-12T17:37:36.907698"
     }
   },
   "4": {
@@ -139,12 +139,12 @@
       "registered": "2025-11-12",
       "last_visit": "2026-01-17"
     },
-    "last_updated": "2026-12-11 18:55:57",
+    "last_updated": "2026-12-12 17:37:36",
     "last_calculation": {
       "credits_change": 5,
       "infection_change": 0.2,
       "whisper_change": 0,
-      "calculation_time": "2026-12-11T18:55:57.571750"
+      "calculation_time": "2026-12-12T17:37:36.907701"
     }
   },
   "3": {
@@ -179,12 +179,12 @@
       "registered": "2025-10-21",
       "last_visit": "2025-10-22"
     },
-    "last_updated": "2026-12-11 18:55:57",
+    "last_updated": "2026-12-12 17:37:36",
     "last_calculation": {
       "credits_change": 5,
       "infection_change": 0.2,
       "whisper_change": 0,
-      "calculation_time": "2026-12-11T18:55:57.571755"
+      "calculation_time": "2026-12-12T17:37:36.907706"
     }
   }
 }
