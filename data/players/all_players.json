@@ -26,14 +26,14 @@
     "forum_stats": {
       "posts": 7,
       "registered": "2026-05-23",
-      "last_visit": "Вчера"
+      "last_visit": "2026-12-17"
     },
-    "last_updated": "2026-12-18 09:02:36",
+    "last_updated": "2026-12-19 08:50:18",
     "last_calculation": {
       "credits_change": 5,
       "infection_change": 0.2,
       "whisper_change": 0,
-      "calculation_time": "2026-12-18T09:02:36.777466"
+      "calculation_time": "2026-12-19T08:50:18.176080"
     }
   },
   "2": {
@@ -63,14 +63,14 @@
     "forum_stats": {
       "posts": 190,
       "registered": "2025-10-21",
-      "last_visit": "Вчера"
+      "last_visit": "2026-12-17"
     },
-    "last_updated": "2026-12-18 09:02:36",
+    "last_updated": "2026-12-19 08:50:18",
     "last_calculation": {
       "credits_change": 5,
       "infection_change": 0.2,
       "whisper_change": 0,
-      "calculation_time": "2026-12-18T09:02:36.777476"
+      "calculation_time": "2026-12-19T08:50:18.176090"
     }
   },
   "5": {
@@ -102,12 +102,12 @@
       "registered": "2026-05-23",
       "last_visit": "2026-11-05"
     },
-    "last_updated": "2026-12-18 09:02:36",
+    "last_updated": "2026-12-19 08:50:18",
     "last_calculation": {
       "credits_change": 5,
       "infection_change": 0.2,
       "whisper_change": 0,
-      "calculation_time": "2026-12-18T09:02:36.777481"
+      "calculation_time": "2026-12-19T08:50:18.176095"
     }
   },
   "4": {
@@ -139,12 +139,12 @@
       "registered": "2025-11-12",
       "last_visit": "2026-01-17"
     },
-    "last_updated": "2026-12-18 09:02:36",
+    "last_updated": "2026-12-19 08:50:18",
     "last_calculation": {
       "credits_change": 5,
       "infection_change": 0.2,
       "whisper_change": 0,
-      "calculation_time": "2026-12-18T09:02:36.777484"
+      "calculation_time": "2026-12-19T08:50:18.176099"
     }
   },
   "3": {
@@ -179,12 +179,12 @@
       "registered": "2025-10-21",
       "last_visit": "2025-10-22"
     },
-    "last_updated": "2026-12-18 09:02:36",
+    "last_updated": "2026-12-19 08:50:18",
     "last_calculation": {
       "credits_change": 5,
       "infection_change": 0.2,
       "whisper_change": 0,
-      "calculation_time": "2026-12-18T09:02:36.777490"
+      "calculation_time": "2026-12-19T08:50:18.176104"
     }
   }
 }
