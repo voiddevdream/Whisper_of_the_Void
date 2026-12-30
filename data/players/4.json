@@ -27,11 +27,11 @@
     "registered": "2025-11-12",
     "last_visit": "2026-01-17"
   },
-  "last_updated": "2026-12-29 10:20:07",
+  "last_updated": "2026-12-30 10:11:30",
   "last_calculation": {
     "credits_change": 5,
     "infection_change": 0.2,
     "whisper_change": 0,
-    "calculation_time": "2026-12-29T10:20:07.393409"
+    "calculation_time": "2026-12-30T10:11:30.084996"
   }
 }
